@@ -1,0 +1,6 @@
+services:
+  web:
+    build: .
+    command: node server.js
+    ports:
+      - "6000:6000"
